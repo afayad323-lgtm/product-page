@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(223, 64%, 98%);
+  font-family: sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ccc;
+}
+.mobile-logo {
+  display: none;
+}
+
+.logo {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+nav {
+  display: flex;
+}
+
+.logo a {
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 120px;
+    left: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    background-color: hsl(223, 64%, 98%);
+    padding: 20px;
+    z-index: 1;
+  }
+  nav.show {
+    display: flex;
+  }
+
+  nav a {
+    text-decoration: none;
+    margin-bottom: 20px;
+  }
+  .mobile-logo {
+    display: block;
+  }
+}
+
+.cart-icon {
+  cursor: pointer;
+}
+.cart {
+  position: absolute;
+  top: 115px;
+  right: 108px;
+  width: 300px;
+  background-color: hsl(223, 64%, 98%);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 10px;
+  display: none;
+  z-index: 2;
+}
+
+.cart button {
+  width: 70%;
+  height: 30px;
+  margin-bottom: 15px;
+  background-color: hsl(26, 100%, 55%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart.show {
+  display: block;
+}
+
+.cart h3 {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+main {
+  display: flex;
+  width: 1200px;
+  justify-content: space-between;
+  align-items: center;
+}
+.images {
+  width: 40%;
+}
+
+.main-img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.thumbs {
+  display: flex;
+  gap: 10px;
+}
+
+.thumbs img {
+  width: 23%;
+  cursor: pointer;
+}
+
+.details {
+  width: 50%;
+}
+
+h3,
+p {
+  opacity: 0.7;
+}
+
+h1,
+p {
+  margin-bottom: 30px;
+}
+.price-box {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.discount {
+  background-color: black;
+  color: white;
+  width: 50px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.old-price {
+  margin-bottom: 15px;
+  text-decoration: line-through;
+}
+
+.actions {
+  display: flex;
+  gap: 40px;
+}
+
+.minus,
+.plus {
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: hsl(26, 100%, 55%);
+}
+.count {
+  margin: 20px;
+}
+
+.add-btn {
+  width: 50%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: hsl(26, 100%, 55%);
+  font-weight: bold;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .images {
+    width: 90%;
+  }
+  .main-img {
+    width: 100%;
+  }
+  .thumbs {
+    display: none;
+  }
+  .details {
+    width: 90%;
+    text-align: left;
+  }
+  .actions {
+    display: flex;
+    flex-direction: column;
+  }
+  .quantity {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .add-btn {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.lightbox.show {
+  display: flex;
+}
+
+.lightbox-content {
+  position: relative;
+  text-align: center;
+}
+
+.lightbox-main {
+  width: 400px;
+  border-radius: 15px;
+}
+
+.lightbox-thumbs {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+.lb-thumb {
+  width: 70px;
+  border-radius: 10px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.lb-thumb.active,
+.thumb.active {
+  border: 3px solid hsl(26, 100%, 55%);
+  opacity: 1;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border-radius: 50%;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 20px;
+  border: none;
+}
+
+.prev {
+  left: -50px;
+}
+
+.next {
+  right: -50px;
+}
+
+.close-lightbox {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  font-size: 40px;
+  cursor: pointer;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .close-lightbox {
+    position: absolute;
+    top: -40px;
+    right: 0px;
+    font-size: 40px;
+    cursor: pointer;
+    color: white;
+  }
+}

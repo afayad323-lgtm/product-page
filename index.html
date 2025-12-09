@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Product Page</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <!-- mobile -->
+        <div class="mobile-logo">
+          <img src="ecommerce-product-page-main/images/icon-menu.svg" alt="" />
+        </div>
+        <img src="ecommerce-product-page-main/images/logo.svg" alt="" />
+        <nav>
+          <a href="">Collection</a>
+          <a href="">Men</a>
+          <a href="">Women</a>
+          <a href="">About</a>
+          <a href="">Contact</a>
+        </nav>
+      </div>
+      <div class="avatar">
+        <img
+          src="ecommerce-product-page-main/images/icon-cart.svg"
+          alt=""
+          class="cart-icon"
+        />
+        <img src="ecommerce-product-page-main/images/image-avatar.png" alt="" />
+        <div class="cart">
+          <h3>Cart</h3>
+          <div class="cart-details"></div>
+        </div>
+      </div>
+    </header>
+    <div class="container">
+      <main>
+        <div class="images">
+          <img
+            src="ecommerce-product-page-main/images/image-product-1.jpg"
+            alt=""
+            class="main-img"
+          />
+          <div class="thumbs">
+            <img
+              src="ecommerce-product-page-main/images/image-product-1-thumbnail.jpg"
+              data-index="0"
+              class="thumb"
+            />
+            <img
+              src="ecommerce-product-page-main/images/image-product-2-thumbnail.jpg"
+              data-index="1"
+              class="thumb"
+            />
+            <img
+              src="ecommerce-product-page-main/images/image-product-3-thumbnail.jpg"
+              data-index="2"
+              class="thumb"
+            />
+            <img
+              src="ecommerce-product-page-main/images/image-product-4-thumbnail.jpg"
+              data-index="3"
+              class="thumb"
+            />
+          </div>
+
+          <!-- LIGHTBOX -->
+          <div class="lightbox">
+            <div class="overlay"></div>
+
+            <div class="lightbox-content">
+              <span class="close-lightbox">&times;</span>
+
+              <img
+                src="ecommerce-product-page-main/images/image-product-1.jpg"
+                class="lightbox-main"
+              />
+
+              <button class="prev">&#10094;</button>
+              <button class="next">&#10095;</button>
+
+              <div class="lightbox-thumbs">
+                <img
+                  src="ecommerce-product-page-main/images/image-product-1-thumbnail.jpg"
+                  class="lb-thumb active"
+                />
+                <img
+                  src="ecommerce-product-page-main/images/image-product-2-thumbnail.jpg"
+                  class="lb-thumb"
+                />
+                <img
+                  src="ecommerce-product-page-main/images/image-product-3-thumbnail.jpg"
+                  class="lb-thumb"
+                />
+                <img
+                  src="ecommerce-product-page-main/images/image-product-4-thumbnail.jpg"
+                  class="lb-thumb"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="details">
+          <h3 class="brand">Sneaker Company</h3>
+          <h1 class="title">Fall Limited Edition Sneakers</h1>
+
+          <p class="desc">
+            These low-profile sneakers are your perfect casual wear companion.
+            Featuring a durable rubber outer sole, they'll withstand everything.
+          </p>
+
+          <div class="price-box">
+            <div class="price">$125.00</div>
+            <div class="discount">50%</div>
+          </div>
+
+          <div class="old-price">$250.00</div>
+          <div class="actions">
+            <div class="quantity">
+              <button class="minus">-</button>
+              <span class="count">0</span>
+              <button class="plus">+</button>
+            </div>
+
+            <button class="add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
